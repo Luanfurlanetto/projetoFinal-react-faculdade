@@ -1,0 +1,36 @@
+
+.hero {
+  text-align: center;
+  padding: 70px 20px 50px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.hero h1 {
+  font-size: 38px;
+  font-weight: 800;
+  letter-spacing: -1px;
+  margin-bottom: 14px;
+  line-height: 1.2;
+}
+
+.hero p {
+  font-size: 16px;
+  color: #6b7280;
+  margin-bottom: 28px;
+}
+
+.btn-hero-publicar {
+  display: inline-block;
+  background-color: #000000;
+  color: #ffffff;
+  padding: 14px 28px;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  transition: transform 0.1s;
+}
+
+.btn-hero-publicar:hover {
+  transform: translateY(-1px);
+}

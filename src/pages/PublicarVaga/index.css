@@ -1,0 +1,131 @@
+/* pagina de publicar vaga */
+.pagina-publicar {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.container-publicar {
+  max-width: 580px;
+  margin: 30px auto;
+  padding: 0 20px;
+  flex: 1;
+  width: 100%;
+}
+
+.barra-voltar {
+  margin-bottom: 16px;
+}
+
+.link-voltar {
+  font-size: 14px;
+  color: #2563eb;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.link-voltar:hover {
+  text-decoration: underline;
+}
+
+.card-publicar {
+  background-color: #ffffff;
+  border: 1px solid #eaeaea;
+  border-radius: 10px;
+  padding: 30px;
+}
+
+.cabecalho-publicar h2 {
+  font-size: 22px;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 6px;
+}
+
+.cabecalho-publicar p {
+  font-size: 14px;
+  color: #6b7280;
+  margin-bottom: 24px;
+}
+
+.alerta {
+  padding: 12px 16px;
+  border-radius: 6px;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.alerta-erro {
+  background-color: #fef2f2;
+  border: 1px solid #fecaca;
+  color: #991b1b;
+}
+
+.alerta-sucesso {
+  background-color: #ecfdf5;
+  border: 1px solid #a7f3d0;
+  color: #065f46;
+}
+
+.form-publicar {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.campo-grupo {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex: 1;
+}
+
+.campo-grupo label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #374151;
+}
+
+.campo-grupo input,
+.campo-grupo select {
+  padding: 10px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 14px;
+  outline: none;
+  background-color: #ffffff;
+  color: #111827;
+}
+
+.campo-grupo input:focus,
+.campo-grupo select:focus {
+  border-color: #000000;
+}
+
+.linha-campos {
+  display: flex;
+  gap: 16px;
+}
+
+@media (max-width: 480px) {
+  .linha-campos {
+    flex-direction: column;
+  }
+}
+
+.btn-salvar {
+  background-color: #000000;
+  color: #ffffff;
+  border: none;
+  padding: 12px;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: opacity 0.2s;
+}
+
+.btn-salvar:hover {
+  opacity: 0.85;
+}

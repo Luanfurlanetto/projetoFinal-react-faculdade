@@ -1,0 +1,60 @@
+/* secao de depoimentos */
+.depoimentos {
+  text-align: center;
+  max-width: 1050px;
+  margin: 70px auto 0;
+  padding: 0 20px;
+}
+
+.depoimentos-titulo {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 6px;
+  color: #111827;
+}
+
+.depoimentos-subtitulo {
+  font-size: 14px;
+  color: #6b7280;
+  margin-bottom: 30px;
+}
+
+.depoimentos-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  text-align: left;
+}
+
+@media (max-width: 768px) {
+  .depoimentos-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.depoimento-card {
+  background-color: #ffffff;
+  border: 1px solid #eaeaea;
+  border-radius: 8px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.depoimento-texto {
+  font-size: 13px;
+  color: #4b5563;
+  line-height: 1.5;
+  margin-bottom: 16px;
+  flex: 1;
+}
+
+.depoimento-autor {
+  font-size: 14px;
+  color: #111827;
+}
+
+.depoimento-cargo {
+  font-size: 12px;
+  color: #9ca3af;
+}

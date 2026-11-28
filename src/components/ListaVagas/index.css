@@ -1,0 +1,37 @@
+/* secao da lista de vagas */
+.lista-vagas-secao {
+  width: 100%;
+}
+
+.cabecalho-lista {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.titulo-lista {
+  font-size: 18px;
+  font-weight: 700;
+  color: #111827;
+}
+
+.contador-vagas {
+  font-size: 13px;
+  color: #6b7280;
+}
+
+.empty-state {
+  background-color: #ffffff;
+  border: 1px dashed #d1d5db;
+  border-radius: 8px;
+  padding: 40px;
+  text-align: center;
+  color: #6b7280;
+  font-size: 15px;
+}
+
+.vagas-container {
+  display: flex;
+  flex-direction: column;
+}
