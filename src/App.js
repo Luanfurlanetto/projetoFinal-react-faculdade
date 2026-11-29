@@ -2,7 +2,7 @@ import { Route, Routes } from 'react-router-dom';
 import { Home } from './pages/Home';
 import { Login } from './pages/Login';
 import { NotFound } from './pages/NotFound';
-import { DetalhesVaga } from './pages/DetalhesVaga';
+import  DetalhesVaga  from './pages/DetalhesVaga';
 import PublicarVaga from "./pages/PublicarVaga"
 
 function App() {

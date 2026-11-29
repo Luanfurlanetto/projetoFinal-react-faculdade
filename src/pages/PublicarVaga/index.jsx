@@ -1,20 +1,20 @@
-import { useState } from 'react';
-import { Link } from 'react-router-dom';
-import './index.css';
-import { Header } from '../../components/Header';
-import { Footer } from '../../components/Footer';
+import { useState } from "react";
+import { Link } from "react-router-dom";
+import "./index.css";
+import { Footer } from "../../components/Footer";
+import { Header } from "../../components/Header";
 
 export default function PublicarVaga() {
   // estados para os campos da vaga
-  const [empresa, setEmpresa] = useState('');
-  const [cargo, setCargo] = useState('');
-  const [salario, setSalario] = useState('');
-  const [modelo, setModelo] = useState('');
-  const [area, setArea] = useState('');
-  const [localizacao, setLocalizacao] = useState('');
+  const [empresa, setEmpresa] = useState("");
+  const [cargo, setCargo] = useState("");
+  const [salario, setSalario] = useState("");
+  const [modelo, setModelo] = useState("");
+  const [area, setArea] = useState("");
+  const [localizacao, setLocalizacao] = useState("");
 
   // estados de feedback
-  const [erro, setErro] = useState('');
+  const [erro, setErro] = useState("");
   const [sucesso, setSucesso] = useState(false);
 
   // funcao vazia exigida pelo professor para marcar o envio ao servidor
@@ -28,7 +28,7 @@ export default function PublicarVaga() {
 
     // verifica se algum campo esta vazio
     if (!empresa || !cargo || !salario || !modelo || !area || !localizacao) {
-      setErro('Por favor, preencha todos os campos obrigatórios.');
+      setErro("Por favor, preencha todos os campos obrigatórios.");
       setSucesso(false);
       return;
     }
@@ -38,21 +38,20 @@ export default function PublicarVaga() {
 
     // ativa mensagem de sucesso e limpa erros
     setSucesso(true);
-    setErro('');
+    setErro("");
 
     // limpa os campos do formulario
-    setEmpresa('');
-    setCargo('');
-    setSalario('');
-    setModelo('');
-    setArea('');
-    setLocalizacao('');
+    setEmpresa("");
+    setCargo("");
+    setSalario("");
+    setModelo("");
+    setArea("");
+    setLocalizacao("");
   }
 
   return (
     <div className="pagina-publicar">
       <Header />
-
       <main className="container-publicar">
         <div className="barra-voltar">
           <Link to="/home" className="link-voltar">
@@ -67,11 +66,7 @@ export default function PublicarVaga() {
           </div>
 
           {/* mensagens de alerta */}
-          {erro && (
-            <div className="alerta alerta-erro">
-              ⚠️ {erro}
-            </div>
-          )}
+          {erro && <div className="alerta alerta-erro">⚠️ {erro}</div>}
 
           {sucesso && (
             <div className="alerta alerta-sucesso">
@@ -89,7 +84,7 @@ export default function PublicarVaga() {
                 value={empresa}
                 onChange={(e) => {
                   setEmpresa(e.target.value);
-                  setErro('');
+                  setErro("");
                 }}
               />
             </div>
@@ -103,7 +98,7 @@ export default function PublicarVaga() {
                 value={cargo}
                 onChange={(e) => {
                   setCargo(e.target.value);
-                  setErro('');
+                  setErro("");
                 }}
               />
             </div>
@@ -118,7 +113,7 @@ export default function PublicarVaga() {
                   value={salario}
                   onChange={(e) => {
                     setSalario(e.target.value);
-                    setErro('');
+                    setErro("");
                   }}
                 />
               </div>
@@ -130,7 +125,7 @@ export default function PublicarVaga() {
                   value={modelo}
                   onChange={(e) => {
                     setModelo(e.target.value);
-                    setErro('');
+                    setErro("");
                   }}
                 >
                   <option value="">Selecione...</option>
@@ -149,7 +144,7 @@ export default function PublicarVaga() {
                   value={area}
                   onChange={(e) => {
                     setArea(e.target.value);
-                    setErro('');
+                    setErro("");
                   }}
                 >
                   <option value="">Selecione...</option>
@@ -166,7 +161,7 @@ export default function PublicarVaga() {
                   value={localizacao}
                   onChange={(e) => {
                     setLocalizacao(e.target.value);
-                    setErro('');
+                    setErro("");
                   }}
                 >
                   <option value="">Selecione...</option>

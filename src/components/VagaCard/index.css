@@ -1,4 +1,4 @@
-/* cartao individual de cada vaga */
+/* cartao da vaga */
 .vaga-card {
   display: flex;
   align-items: center;
@@ -7,19 +7,28 @@
   border: 1px solid #eaeaea;
   border-radius: 8px;
   padding: 16px 20px;
-  transition: border-color 0.2s, box-shadow 0.2s;
   margin-bottom: 12px;
+  transition: all 0.2s ease;
 }
 
 .vaga-card:hover {
   border-color: #d1d5db;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
 }
 
-.vaga-icone {
+/* alinha o icone e os dados em linha horizontal */
+.vaga-card-esquerda {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+/* quadrado estilizado do icone da empresa */
+.vaga-card-icone {
   width: 44px;
   height: 44px;
-  background-color: #000000;
+  min-width: 44px;
+  background-color: #262626; /* tom escuro elegante */
   color: #ffffff;
   border-radius: 8px;
   display: flex;
@@ -27,62 +36,68 @@
   justify-content: center;
   font-size: 18px;
   font-weight: 700;
-  flex-shrink: 0;
-  margin-right: 16px;
+  text-transform: uppercase;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  user-select: none;
 }
 
-.vaga-info {
+/* informacoes da vaga */
+.vaga-card-info {
   display: flex;
   flex-direction: column;
   gap: 4px;
-  flex: 1;
 }
 
-.vaga-empresa {
-  font-size: 12px;
+.vaga-card-empresa {
+  font-size: 13px;
   color: #6b7280;
   font-weight: 500;
 }
 
-.vaga-cargo {
+.vaga-card-cargo {
   font-size: 16px;
-  font-weight: 600;
+  font-weight: 700;
   color: #111827;
+  margin: 0;
 }
 
-.vaga-tags {
+/* tags de modelo e salario */
+.vaga-card-tags {
   display: flex;
   gap: 8px;
-  margin-top: 2px;
+  margin-top: 4px;
 }
 
-.tag-salario, .tag-modelo {
+.tag-salario, 
+.tag-modelo {
   font-size: 12px;
   background-color: #f3f4f6;
   color: #4b5563;
-  padding: 2px 8px;
+  padding: 3px 8px;
   border-radius: 4px;
+  font-weight: 500;
 }
 
-.vaga-acoes {
+/* lado direito: tempo e link */
+.vaga-card-acoes {
   display: flex;
-  flex-direction: column;
-  align-items: flex-end;
-  gap: 6px;
+  align-items: center;
+  gap: 16px;
 }
 
-.vaga-tempo {
-  font-size: 12px;
-  color: #9ca3af;
+.vaga-card-tempo {
+  font-size: 13px;
+  color: #6b7280;
 }
 
 .btn-candidatar {
   font-size: 13px;
   color: #000000;
-  font-weight: 500;
-  
+  font-weight: 600;
+  text-decoration: underline;
+  transition: opacity 0.2s;
 }
 
 .btn-candidatar:hover {
-  color: #1d4ed8;
+  opacity: 0.7;
 }

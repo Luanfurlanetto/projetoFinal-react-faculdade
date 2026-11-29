@@ -4,6 +4,8 @@ import { Header } from "../../components/Header"
 import Hero from "../../components/Hero"
 import { Depoimentos } from "../../components/Depoimentos"
 import Filtros from "../../components/Filtros"
+import "./index.css"
+import { Footer } from "../../components/Footer"
 
 
 export function Home(){
@@ -30,8 +32,10 @@ export function Home(){
             </section>
         </main>
         <Depoimentos/>
+        <Footer/>
 
         </div>
+
 
     )
 }

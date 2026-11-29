@@ -27,6 +27,7 @@ export function Depoimentos(){
         <h2 className="depoimentos-titulo"> quem ja usa o OpenBoard </h2>
         <p className="depoimento-subtitulo">Depoimentos de recrutadores e candidatos que ja fecharam vaga por aqui.</p>
         <div className="depoimentos-grid">
+          {/* listando depoimentos com map */}
             {depoimentos.map(depoimento=> (
               <div className="depoimento-card" key={depoimento.id}>
                     <p className="depoimento-texto">{depoimento.texto}</p>

@@ -1,0 +1,22 @@
+/* grid da home que organiza filtros e vagas lado a lado */
+.home-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.home-conteudo-grid {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  gap: 40px;
+  max-width: 1050px;
+  margin: 30px auto 0;
+  padding: 0 20px;
+  width: 100%;
+}
+
+@media (max-width: 768px) {
+  .home-conteudo-grid {
+    grid-template-columns: 1fr;
+  }
+}

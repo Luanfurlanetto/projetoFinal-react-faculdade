@@ -3,7 +3,7 @@ import './index.css';
 
 export default function VagaCard({ id, empresa, cargo, salario, modelo, publicada }) {
   // calcula a inicial da empresa dinamicamente
-  const iconeEmpresa = empresa ? empresa.charAt(0).toUpperCase() : '?';
+  const iconeEmpresa = empresa.charAt(0).toUpperCase();
 
   return (
     <article className="vaga-card">

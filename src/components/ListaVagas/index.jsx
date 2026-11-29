@@ -34,7 +34,7 @@ export default function ListaVagas({ filtros }) {
         </div>
       ) : (
         <div className="vagas-container">
-          {/* populando com .map e key obrigatoria */}
+          {/* listando vagas com map e passando props para componente vagacard */}
           {vagasFiltradas.map((vaga) => (
             <VagaCard
               key={vaga.id}
